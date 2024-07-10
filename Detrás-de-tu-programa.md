@@ -143,3 +143,15 @@ Sabemos que cada computadora ejecuta la misma cantidad de instrucciones. Llamemo
 
 ![imagen](https://github.com/Muriel627/1ELE01/assets/160170203/0e67451f-b23d-4c29-816f-55caed53fc95)
 
+![imagen](https://github.com/Muriel627/1ELE01/assets/160170203/b1245188-8973-4cd9-ad7c-0c447faeb5c2)
+
+![imagen](https://github.com/Muriel627/1ELE01/assets/160170203/45bac127-db44-43d2-896e-6f5078476960)
+
+![imagen](https://github.com/Muriel627/1ELE01/assets/160170203/5317a548-b873-42f1-9344-465b2a0dffc4)
+
+# Ecuación clásica
+
+![imagen](https://github.com/Muriel627/1ELE01/assets/160170203/31a7b616-c9c8-400a-b468-6ceff3ccacbb)
+
+![imagen](https://github.com/Muriel627/1ELE01/assets/160170203/16e57dc9-88e1-4a52-a502-f7cc511735e3)
+
