@@ -122,4 +122,122 @@ Circuito AND usando compuertas NOR
 
 # Función OR exclusivo
 
+La compuerta XOR, también conocida como “OR exclusiva”, se le denomina la compuerta de “algunos pero no todos”, su expresión Booleana es una suma binaria de un dígito cada uno y el resultado obtenido será la salida. La salida tiene un estado activo “1” al tener las entradas en estados diferentes (Una activa y otra inactiva). 
+
+![image](https://github.com/user-attachments/assets/0e016d3c-ff3a-4835-a02e-ec76b6e9972e)
+![image](https://github.com/user-attachments/assets/c6f4dbe2-eac5-4b5f-98b5-f57ceb4955a5)
+
+![image](https://github.com/user-attachments/assets/10444069-2e70-4888-a18b-fdf3e290ee54)
+
+![image](https://github.com/user-attachments/assets/93fc0ab4-14a3-4d4f-8c61-e76dcd1131e2)
+
+## Circuito equivalente
+
+![image](https://github.com/user-attachments/assets/474defd3-fba7-43e3-808a-595297b08040)
+
+![image](https://github.com/user-attachments/assets/fe061a99-f722-4c49-aa3c-92fcbbaded94)
+
+![image](https://github.com/user-attachments/assets/962fa40d-9bcc-4d6c-88ee-387be7c20fb0)
+
+![image](https://github.com/user-attachments/assets/cc7109d6-cf7a-4a0b-844c-c2eafd978b77)
+
+
+## Tabla de verdad con 3 entradas
+
+![image](https://github.com/user-attachments/assets/97bf2586-41a5-4d16-9500-04a3e6cbaf71)
+
+
+## Función NOR exclusivo
+
+![image](https://github.com/user-attachments/assets/7550b899-e203-401e-8a81-e4c699109adf)
+
+![image](https://github.com/user-attachments/assets/1af5cd29-118c-4049-af5a-af029c42ef83)
+
+
+## Mapa de karnaugh para una función OR exclusivo 
+
+![image](https://github.com/user-attachments/assets/bb66aee9-c325-405b-83dd-f9c52054ff10)
+
+![image](https://github.com/user-attachments/assets/7ae437f1-7244-4361-9d22-ea0b1403c975)
+
+## Generación y verificación de paridad
+
+Las funciones OR exclusivo son muy útiles en los sistemas que requieren códigos para detectar y corregir errores. Se utiliza un bit de paridad para detectar errores durante la transmisión de información binaria. 
+
+### Generación de paridad
+
+La paridad se refiere al número de unos (bits con valor 1) en un conjunto de datos. Se añade un bit extra, llamado bit de paridad, al final de los datos para que el número total de unos sea par (paridad par) o impar (paridad impar).
+
+- Paridad par: Se asegura de que el número total de unos (incluyendo el bit de paridad) sea par.
+- Paridad impar: Se asegura de que el número total de unos (incluyendo el bit de paridad) sea impar.
+
+### Ejemplo
+
+Supongamos que tenemos el dato `1010`
+
+- Si usamos paridad par, y el números de unos en `1010` es 2 (ya es par), entonces el bit de paridad es `0`.
+- Si usamos paridad impar, el bit de paridad sería `1` para hacer el número de unos impar.
+
+**Resultado:**
+
+- Paridad par: `10100`
+
+- Paridad impar: `10101`
+
+![image](https://github.com/user-attachments/assets/8eed9ea3-2dc5-4a7b-984c-83aad0a31478)
+
+![image](https://github.com/user-attachments/assets/6dab70fd-6157-40f3-817a-fdbf83eaf727)
+
+## Verificación de paridad
+
+Cuando los datos se reciben, se verifica si el número total de unos (incluyendo el bit de paridad) es par o impar, dependiendo del tipo de paridad utilizada.
+
+- **Paridad par:** Si el número de unos es impar, significa que hubo un error en la trasmisión.
+
+- **Paridad impar:** Si el número de unos es par, significa que hubo un error en la transmisión.
+
+![image](https://github.com/user-attachments/assets/89d16cdb-c92c-452f-8cf1-bf3f585f5833)
+
+![image](https://github.com/user-attachments/assets/79bf3b98-1b62-4e61-ab1b-2f367a67a632)
+
+![image](https://github.com/user-attachments/assets/58d2adec-ccb8-4060-aecc-08d40193bef0)
+
+### Ejemplo 1: Transmisión correcta con paridad par
+
+**1. Datos originales: `1101`
+
+- Números de unos= 3 (impar)
+
+**2. Agregar bit de paridad par:**
+
+- Para hacer que el número total de unos sea par, agregamos un bit de paridad `1` al final.
+- Datos transmitidos: `11011` (4 unos, que es par).
+
+**3. Datos recibidos: `11011`
+
+- El receptor cuenta 4 unos (par)
+- Transmisión correcta porque el número de unos es par, como se esperaba.
+
+### Ejemplo 2: Transmisión incorrecta con paridad par
+
+**1. Datos originales: `1101`
+
+- Números de unos= 3 (impar)
+
+**2. Agregar bit de paridad par:**
+
+- Para hacer que el número total de unos sea par, agregamos un bit de paridad `1` al final.
+- Datos transmitidos: `11011` (4 unos, que es par).
+
+**3. Datos recibidos con error: `11111`
+
+- En este caso, debido a un error en la transmisión, uno de los bits cambió, y el receptor cuenta 5 unos (impar).
+- Error de transmisión porque el número de unos es impar, lo que no coincide con la paridad par utilizada.
+
 # Lenguaje de descripción de hardware (HDL)
+
+Los lenguajes de descripción de hardware son lenguajes que describen el hardware de los sistemas digitales en forma textual. Se parecen a los lenguajes de programación, pero están orientados específicamente a la descripción de las estructuras y el comportamiento del hardware.
+
+Sirven para representar diagramas lógicos, expresiones booleanas y otros circuitos complejos. El HDL sirve para representar y documentar sistemas digitales en una forma susceptible de ser leída tanto por personas como por computadoras, y es apropiado como lenguaje de intercambio entre diseñadores.
+
+![image](https://github.com/user-attachments/assets/c7fceb3c-b38e-444e-b24d-0b159e9d2286)
