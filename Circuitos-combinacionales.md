@@ -30,7 +30,40 @@ Son muy comunes en los circuitos combinacionales. Estos eligen una salida entre 
 
 ![image](https://github.com/user-attachments/assets/d590061b-c895-485a-9acd-9ba2283d951b)
 
-Se muestra la tabla de verdad con dos entradas `D0` y 
+Se muestra la tabla de verdad con dos entradas `D0` y `D1`, una entrada de selección `S` y una salida `Y`. El multiplexor elige entre las dos entradas basado en la selección: si `S = 0`, `Y = D0`, y si `S = 1`, `Y = D1`. `S` también es llamado control de señal porque controla lo que el mux hace.
+
+**Multiplexer usando lógica de suma de productos**
+
+![image](https://github.com/user-attachments/assets/875efb44-0aa0-4672-b14d-f54fcd6cece1)
+
+**Multiplexer usando buffers tristate**
+
+![image](https://github.com/user-attachments/assets/88121cbd-927a-4191-9ace-7d0b524ee098)
+
+## Multiplexores grandes
+
+Un multiplexor de 4 entradas y una salida. Para esto se necesitan dos señales de control para escoger entre las 4 entradas (ya que, 2^2 = 4). El multiplexor 4:1 puede ser construido por lógica de suma de productos, triestados, decodificadores o varios multiplexers de 2:1.
+
+![image](https://github.com/user-attachments/assets/752dc40e-56ac-45d2-a3ce-12694a12d00a)
+
+![image](https://github.com/user-attachments/assets/ed8ab943-a7cf-47f8-bfc2-b767ab53cbcb)
+
+Multiplexores de 16:1 u 8:1 pueden ser construidos mediante la expansión de métodos:
+
+![image](https://github.com/user-attachments/assets/93cc274b-35fe-43f2-91e9-5368ddd8cc36)
+
+![image](https://github.com/user-attachments/assets/a01dd2a8-5ec2-42c9-b99a-035634580dbd)
+
+# Demultiplexor
+
+Un demultiplexor (o demux) es un circuito que toma una única entrada y la dirige a una de varias salidas posibles, dependiendo de los valores en sus líneas de selección.
+
+Puede usarse para seleccionar y activar uno entre varios dispositivos, como encender solo una lámpara en un conjunto de varias lámparas. En una computadora, el demux puede ser parte de la lógica que selecciona una ubicación específica de memoria. En sistemas de comunicación, un demux puede dirigir una señal de datos a una de varias rutas posibles.
+
+![image](https://github.com/user-attachments/assets/b2eaa058-0279-4ebc-a390-e80b2cb21420)
+
+![image](https://github.com/user-attachments/assets/de7df83c-8699-4237-b2ac-f006ee4e3923)
+
 # Codificador
 
 Un codificador o encoder es un circuito digital que convierte una entrada activa de múltiples señales en una salida con un valor binario correspondiente. En otras palabras, un codificador toma una entrada de `2^n` señales y produce una salida de `n` bits.
@@ -91,6 +124,29 @@ Este decodificador tiene 4 bits de entrada y produce siete salidas para controla
 ![image](https://github.com/user-attachments/assets/11d3029f-a0eb-4985-8ecf-d9d10d5b2f13)
 
 ![image](https://github.com/user-attachments/assets/917699d4-94fd-471e-a311-b078e6d36f44)
+
+# Semi-sumador
+
+Es un circuito aritmético que efectúa la suma de dos dígitos binarios. El circuito tiene dos entradas y dos salidas. Las variables de entrada son los sumandos, y por las variables de salida se obtienen la suma y el acarreo. Asignamos los símbolos X e Y a las dos entradas y S (por Suma) y C (por aCarreo, o Carry) a las salidas. La salida C solo es 1 cuando ambas entradas son 1. La salida S representa el bit menos significativo de la suma.
+
+![image](https://github.com/user-attachments/assets/0cd4f93d-cb57-49c8-8e26-383b4a246f3b)
+
+![image](https://github.com/user-attachments/assets/78eadfdc-b460-4c7b-86f4-d0b146273a70)
+
+# Sumador completo (full-adder)
+
+Un sumador completo es un circuito combinacional que efectúa la suma aritmética de tres bits de entrada. Además de las entradas, tiene dos salidas. Dos de las variables de entrada son X e Y, representan los dos bits significativos al sumar. La tercera entrada Z, representa el acarreo que procede de la posición anterior menos significativa. Se necesitan dos salidas porque la suma de tres bits puede tomar valores entre 0 a 3.
+
+![image](https://github.com/user-attachments/assets/83957831-8811-42e8-afb9-2360fa164bf0)
+
+![image](https://github.com/user-attachments/assets/4bf48664-d9fb-4373-8bf8-df7d6d04a0b2)
+
+# Tiempo
+
+Uno de los problemas más complicados en el diseño de un circuito es el tiempo: hacer que un circuito ejecute rápido. La salida de datos se demora al responder ante una entrada. A continuación se muestra el `delay` entre un cambio de entrada y la siguiente salida. Este diagrama se llama diagrama de tiempo. La transición de alto a bajo (1 a 0) se llama `flanco de caída`. La flecha azul indica que el `flanco de subida` de `Y` es causado por el `flanco de subida` de `A`. Se tiene un retraso desde la mitad de la entrada A hasta la mitad de la salida Y.
+Una de las características de los circuitos combinacionales es el delay.
+
+![image](https://github.com/user-attachments/assets/7874c9b5-9e74-4d2b-8ced-b8416e961731) 
 
 # Procedimiento de análisis
 
