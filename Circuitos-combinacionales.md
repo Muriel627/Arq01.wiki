@@ -75,6 +75,14 @@ Es un circuito combinacional que implementa una función de prioridad. La funci�
 
 ![image](https://github.com/user-attachments/assets/84a75292-1f61-4652-a46a-cec60b424ef6)
 
+# Decodificador de pantalla de siete segmentos
+
+Este decodificador tiene 4 bits de entrada y produce siete salidas para controlar los diodos emisores de luz desde el dígito 0 al 9. Las siete salidas son llamados segmentos de la letra `a` hasta `g`. 
+
+![image](https://github.com/user-attachments/assets/f8344194-0569-423b-abc3-8f589924c1eb)
+
+![image](https://github.com/user-attachments/assets/11d3029f-a0eb-4985-8ecf-d9d10d5b2f13)
+
 # Procedimiento de análisis
 
 - Asegurarse que el circuito sea combinacional y no secuencial: Un circuito combinacional tiene compuertas lógicas sin trayectorias de retroalimentación ni elementos de memoria como los flipflops.
