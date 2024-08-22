@@ -24,6 +24,13 @@ Si quiero que la entrada `E2` pase sin que se mezcle con `E1`, entonces debo des
 - Memoria RAM: En una RAM, las líneas de datos utilizan triestado para desconectar la memoria cuando no está siendo leída o escrita, permitiendo que otros dispositivos usen el bus.
 - Multiplexores de buses: En un multiplexor, el triestado se usa para permitir que diferentes señales compartan la misma línea de salida pero solo una señal está activa en un momento dado.
 
+# Multiplexores (mux)
+
+Son muy comunes en los circuitos combinacionales. Estos eligen una salida entre todas las posibles entradas basadas en el valor del bit de selección.
+
+![image](https://github.com/user-attachments/assets/d590061b-c895-485a-9acd-9ba2283d951b)
+
+Se muestra la tabla de verdad con dos entradas `D0` y 
 # Codificador
 
 Un codificador o encoder es un circuito digital que convierte una entrada activa de múltiples señales en una salida con un valor binario correspondiente. En otras palabras, un codificador toma una entrada de `2^n` señales y produce una salida de `n` bits.
@@ -82,6 +89,8 @@ Este decodificador tiene 4 bits de entrada y produce siete salidas para controla
 ![image](https://github.com/user-attachments/assets/f8344194-0569-423b-abc3-8f589924c1eb)
 
 ![image](https://github.com/user-attachments/assets/11d3029f-a0eb-4985-8ecf-d9d10d5b2f13)
+
+![image](https://github.com/user-attachments/assets/917699d4-94fd-471e-a311-b078e6d36f44)
 
 # Procedimiento de análisis
 
