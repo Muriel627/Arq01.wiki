@@ -153,6 +153,7 @@ La compuerta XOR, también conocida como “OR exclusiva”, se le denomina la c
 
 ![image](https://github.com/user-attachments/assets/1af5cd29-118c-4049-af5a-af029c42ef83)
 
+![images](https://github.com/user-attachments/assets/655ea23a-9570-4486-b218-213e46cb2fe8)
 
 ## Mapa de karnaugh para una función OR exclusivo 
 
