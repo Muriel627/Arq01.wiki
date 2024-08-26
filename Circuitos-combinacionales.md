@@ -2,6 +2,39 @@ Un circuito combinacional consiste en compuertas lógicas cuyas salidas en cualq
 
 ![image](https://github.com/user-attachments/assets/76b8b0f7-aad3-41fe-8726-8b2d8ca585c8)
 
+# Transistor
+
+Se llama transistor (del inglés: transfer resistor, “resistor de transferencia”) a un tipo de dispositivo electrónico semiconductor, capaz de modificar una señal eléctrica de salida como respuesta a una de entrada, sirviendo como amplificador, conmutador, oscilador o rectificador de la misma.
+
+Es un tipo de dispositivo de uso común en numerosos aparatos, como relojes, lámparas, tomógrafos, celulares, radios, [televisores](https://concepto.de/television-digital/) y, sobre todo, como componente de los circuitos integrados (chips o microchips).
+
+Los transistores tienen su origen en la necesidad de controlar el flujo de la [corriente eléctrica](https://concepto.de/energia-electrica/) en diversas aplicaciones, como parte de la evolución del campo de la [electrónica](https://concepto.de/electronica/). Su antecesor directo fue un aparato inventado por Julius Edgar Lilienfeld en Canadá en 1925, pero no sería hasta mediados de siglo cuando podría implementarse usando materiales semiconductores (en lugar de tubos al vacío).
+
+Los primeros logros en este sentido consistieron en la ampliación de la potencia de una señal eléctrica a partir de conducirla a través de dos puntales de oro aplicados a un cristal de germanio.
+
+El nombre de transistor fue propuesto por el ingeniero estadounidense John R. Pierce, a partir de los primeros modelos diseñados por los Laboratorios Bell. El primer transistor de contacto apareció en Alemania en 1948, mientras que el primero de alta frecuencia fue inventado en 1953 en los Estados Unidos.
+
+Estos fueron los primeros pasos hacia la explosión electrónica de la segunda mitad del siglo XX, que permitieron, entre muchas otras cosas, el desarrollo de las computadoras.
+
+En la construcción de los transistores hoy en día se emplean materiales como germanio (Ge), silicio (Si), arseniuro de galio (GaAs) o aleaciones de silicio y germanio o silicio y aluminio. Dependiendo del material usado, el dispositivo podrá resistir una cantidad determinada de tensión eléctrica y una máxima temperatura de calentamiento por resistencia.
+
+## ¿Cómo funciona un transistor?
+
+Todo transistor se compone de tres elementos: base, colector y emisor.
+
+Los transistores operan sobre un flujo de corriente, operando como amplificadores (recibiendo una señal débil y generando una fuerte) o como interruptores (recibiendo una señal y cortándole el paso) de la misma. Esto ocurre dependiendo de cuál de las tres posiciones ocupe un transistor en un determinado momento, y que son:
+
+- En activa. Se permite el paso de un nivel de corriente variable (más o menos corriente).
+- En corte. No deja pasar la corriente eléctrica.
+- En saturación. Deja pasar todo el caudal de la corriente eléctrica (corriente máxima).
+
+En este sentido, el transistor funciona como una llave de paso de una tubería: si está totalmente abierto deja entrar todo el caudal del agua, si está cerrado no deja pasar nada, y en sus posiciones intermedias deja pasar más o menos agua.
+
+Ahora bien: todo transistor se compone de tres elementos: base, colector y emisor. La primera es la que media entre el emisor (por donde entra el caudal de corriente) y el colector (por donde sale el caudal de corriente). Y lo hace, a su vez, activada por una corriente eléctrica menor, distinta de la que modulada por el transistor.
+
+De esta manera, si la base no recibe corriente, el transistor se ubica en posición de corte; si recibe una corriente intermedia, la base abrirá el flujo en determinada cantidad; y si la base recibe la suficiente corriente, entonces se abrirá del todo el dique y pasará el total de la corriente modulada.
+
+Se entiende así que el transistor opera como un modo de controlar la cantidad de electricidad que pasa en determinado momento, permitiendo así la construcción de relaciones lógicas de interconexión.
 # Tri-estado
 
 Una salida con tres estados posibles es una salida Tri-Estado o Tri-State. Los tres estados son conocidos como Alto (1), Bajo (0) y de Alta Impedancia o Hi-Z. Los dispositivos que utilizan estas salidas constan de una entrada adicional llamada habilitación o Enable para establecer las salidas del dispositivo en el estado de alta impedancia. Si el `enable` está activado entonces se podrá transferir la señal ya sea 1 o 0, si no está activado no pasa ninguna señal. Esto es útil para evitar la corrupción de señales.
