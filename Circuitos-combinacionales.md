@@ -40,6 +40,10 @@ Se entiende así que el transistor opera como un modo de controlar la cantidad d
 
 ![imagen](https://github.com/user-attachments/assets/bd60a3b1-e5ec-4497-be9c-ba43dc6ddf06)
 
+# And gate
+
+![imagen](https://github.com/user-attachments/assets/50032536-c140-43c0-9132-32a599297549)
+
 # Tri-estado
 
 Una salida con tres estados posibles es una salida Tri-Estado o Tri-State. Los tres estados son conocidos como Alto (1), Bajo (0) y de Alta Impedancia o Hi-Z. Los dispositivos que utilizan estas salidas constan de una entrada adicional llamada habilitación o Enable para establecer las salidas del dispositivo en el estado de alta impedancia. Si el `enable` está activado entonces se podrá transferir la señal ya sea 1 o 0, si no está activado no pasa ninguna señal. Esto es útil para evitar la corrupción de señales.
@@ -81,6 +85,8 @@ Se muestra la tabla de verdad con dos entradas `D0` y `D1`, una entrada de selec
 ## Multiplexores grandes
 
 Un multiplexor de 4 entradas y una salida. Para esto se necesitan dos señales de control para escoger entre las 4 entradas (ya que, 2^2 = 4). El multiplexor 4:1 puede ser construido por lógica de suma de productos, triestados, decodificadores o varios multiplexers de 2:1.
+
+![imagen](https://github.com/user-attachments/assets/0ca7d458-d893-4ddc-a656-77eb7cd5a94a)
 
 ![image](https://github.com/user-attachments/assets/752dc40e-56ac-45d2-a3ce-12694a12d00a)
 
