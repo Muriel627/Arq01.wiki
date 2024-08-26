@@ -6,9 +6,9 @@ Un circuito combinacional consiste en compuertas lógicas cuyas salidas en cualq
 
 Se llama transistor (del inglés: transfer resistor, “resistor de transferencia”) a un tipo de dispositivo electrónico semiconductor, capaz de modificar una señal eléctrica de salida como respuesta a una de entrada, sirviendo como amplificador, conmutador, oscilador o rectificador de la misma.
 
-Es un tipo de dispositivo de uso común en numerosos aparatos, como relojes, lámparas, tomógrafos, celulares, radios, [televisores](https://concepto.de/television-digital/) y, sobre todo, como componente de los circuitos integrados (chips o microchips).
+Es un tipo de dispositivo de uso común en numerosos aparatos, como relojes, lámparas, tomógrafos, celulares, radios, televisores y, sobre todo, como componente de los circuitos integrados (chips o microchips).
 
-Los transistores tienen su origen en la necesidad de controlar el flujo de la [corriente eléctrica](https://concepto.de/energia-electrica/) en diversas aplicaciones, como parte de la evolución del campo de la [electrónica](https://concepto.de/electronica/). Su antecesor directo fue un aparato inventado por Julius Edgar Lilienfeld en Canadá en 1925, pero no sería hasta mediados de siglo cuando podría implementarse usando materiales semiconductores (en lugar de tubos al vacío).
+Los transistores tienen su origen en la necesidad de controlar el flujo de la corriente eléctrica en diversas aplicaciones, como parte de la evolución del campo de la electrónica. Su antecesor directo fue un aparato inventado por Julius Edgar Lilienfeld en Canadá en 1925, pero no sería hasta mediados de siglo cuando podría implementarse usando materiales semiconductores (en lugar de tubos al vacío).
 
 Los primeros logros en este sentido consistieron en la ampliación de la potencia de una señal eléctrica a partir de conducirla a través de dos puntales de oro aplicados a un cristal de germanio.
 
@@ -35,6 +35,11 @@ Ahora bien: todo transistor se compone de tres elementos: base, colector y emiso
 De esta manera, si la base no recibe corriente, el transistor se ubica en posición de corte; si recibe una corriente intermedia, la base abrirá el flujo en determinada cantidad; y si la base recibe la suficiente corriente, entonces se abrirá del todo el dique y pasará el total de la corriente modulada.
 
 Se entiende así que el transistor opera como un modo de controlar la cantidad de electricidad que pasa en determinado momento, permitiendo así la construcción de relaciones lógicas de interconexión.
+
+# Not gate
+
+![imagen](https://github.com/user-attachments/assets/bd60a3b1-e5ec-4497-be9c-ba43dc6ddf06)
+
 # Tri-estado
 
 Una salida con tres estados posibles es una salida Tri-Estado o Tri-State. Los tres estados son conocidos como Alto (1), Bajo (0) y de Alta Impedancia o Hi-Z. Los dispositivos que utilizan estas salidas constan de una entrada adicional llamada habilitación o Enable para establecer las salidas del dispositivo en el estado de alta impedancia. Si el `enable` está activado entonces se podrá transferir la señal ya sea 1 o 0, si no está activado no pasa ninguna señal. Esto es útil para evitar la corrupción de señales.
